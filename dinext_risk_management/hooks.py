@@ -122,8 +122,6 @@ doctype_js = {"Project" :
 # ------------
 
 # before_install = "dinext_risk_management.install.before_install"
-after_install = "dinext_risk_management.install.after_install"
-after_migrate = "dinext_risk_management.install.after_migrate"
 
 # Uninstallation
 # ------------
@@ -287,3 +285,4 @@ after_migrate = "dinext_risk_management.install.after_migrate"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+dinext_dashboard_providers = ["dinext_risk_management.dashboard.provide"]
